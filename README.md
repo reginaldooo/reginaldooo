@@ -20,4 +20,4 @@ Hand me a dataset with an engine in it, a pit lane or a pipeline, and I lose tra
   <img src="./profile-output/languages.svg" width="49%" alt="Top languages by commits">
 </p>
 
-<sub><!--UPDATED-->Last updated on 11/12/2026 12:11:47 UTC<!--/UPDATED--> · refreshed every 6 hours</sub>
+<sub><!--UPDATED-->Last updated on 12/12/2026 08:55:09 UTC<!--/UPDATED--> · refreshed every 6 hours</sub>

@@ -2,9 +2,9 @@
 
 I'm Reginaldo, a problem-driven builder working across design, data, AI, and web development.
 
-I'm interested in turning complex problems into things we can understand, measure, and improve. My recent work includes analyzing Formula 1 pit stops, evaluating drivers across seven decades, and exploring inefficiencies in the oil and gas industry.
+I enjoy exploring unfamiliar problems, understanding how things work, and finding ways to make them better. My approach is simple: stay curious, learn what I need, and turn ideas into something useful.
 
-Different domains, same approach: understand the problem, explore the data, and build something useful.
+Always learning, experimenting, and building.
 
 <p>
   <a href="mailto:farrelreginaldoahnaf@gmail.com"><img src="https://img.shields.io/badge/Email-e22718?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>

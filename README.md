@@ -1,8 +1,10 @@
 ## Hello, I'm Regin 👋
 
-I'm Reginaldo. I start with the problem, then learn whatever it takes to solve it, across design, data, AI and the web.
+I'm Reginaldo, a problem-driven builder working across design, data, AI, and web development.
 
-Hand me a dataset with an engine in it, a pit lane or a pipeline, and I lose track of time. Lately that has meant scoring pit stops, rating drivers across seven decades, and hunting for where oil and gas fields leak value. Same habit every time, find the question behind the numbers.
+I'm interested in turning complex problems into things we can understand, measure, and improve. My recent work includes analyzing Formula 1 pit stops, evaluating drivers across seven decades, and exploring inefficiencies in the oil and gas industry.
+
+Different domains, same approach: understand the problem, explore the data, and build something useful.
 
 <p>
   <a href="mailto:farrelreginaldoahnaf@gmail.com"><img src="https://img.shields.io/badge/Email-e22718?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
